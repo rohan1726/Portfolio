@@ -128,7 +128,7 @@ const Hero = () => {
 
                         {/* Image Container */}
                         <div className="relative rounded-2xl overflow-hidden m-[1px] h-[calc(100%-2px)]" style={{ transform: 'translateZ(20px)' }}>
-                            <img src="/images/self.png"
+                            <img src="/images/self.webp"
                              alt="img"
                              className="w-full h-full object-cover"
                               />
